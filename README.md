@@ -1,4 +1,10 @@
+![Material You / Палитра терминала](docs/material-you-suite.svg)
+
 # Material You Terminal
+
+> **Палитра терминала** · Генерация общей схемы для kitty, fish, starship и fastfetch.
+
+[Установка](#установка) · [Настройки](#настройки) · [Разработка](#разработка)
 
 Material You (Material Design 3) для терминала: **kitty**, **fish**, **starship** и **fastfetch**
 в одной палитре, сгенерированной из цвета или обоев. Плавные анимации и живая перекраска
@@ -306,3 +312,11 @@ GIF обеих фаз, лист ключевых кадров и `metrics.json` 
 [Атрибуция логотипа и лицензия CC BY 4.0](cli/assets/ATTRIBUTION.md).
 
 План обновления карточки: [центрирование и согласованная заставка](docs/card-motion-plan.md).
+
+## Экосистема Material You
+
+Связанные части рабочего стола, которые можно подключать отдельно.
+
+[Kitty-Material-You](https://github.com/Kostr2007/Kitty-Material-You) · движение в терминале  
+[Wallpaper-MY](https://github.com/Kostr2007/Wallpaper-MY) · генератор обоев  
+[Rofi-Material-You](https://github.com/Kostr2007/Rofi-Material-You) · лаунчер приложений
